@@ -78,3 +78,9 @@ npm run build
 ## Project Status
 
 Frontend template completed. Backend development, API integration, security implementation, and deployment are planned for future development.
+
+## License
+
+Copyright © 2026 **awlxdev | karawawitech**.
+
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
