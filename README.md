@@ -1,9 +1,5 @@
 # AERAVA Travel & Homestay
 
-Travel & Homestay Website Template built with React and Vite.
-
-# AERAVA Travel & Homestay
-
 ![AERAVA Travel & Homestay](./public/images/aerava.png)
 
 Travel & Homestay Website Template built with React and Vite.
